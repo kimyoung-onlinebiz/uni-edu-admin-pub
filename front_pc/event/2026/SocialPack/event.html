@@ -281,13 +281,13 @@
                         <li><p><img src="//cdn.kystudy.co.kr/User/Content/images/event/2024/Social_240307/images/head_txbar.png"></p></li>
                     </ul>
                     <p class="main_title"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2024/Social_240307/images/main_title.png"></p>
-                    <p class="btn02"><a href="#none" onclick="showPop(2)"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2024/Social_240307/images/main_btn02.png" alt="개설과목 보기"></a></p>
+                    <p class="btn02"><a href="#none" onclick="return showPop(2);"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2024/Social_240307/images/main_btn02.png" alt="개설과목 보기"></a></p>
                     <p class="con_img"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2024/Social_240307/images/main_icon.png"></p>
 
                     <!-- 레이어 팝업 : 개설과목 -->
                     <div id="popup2" class="pop_wp" style="display: none">
                         <div class="popup-table">
-                            <a href="#none" onclick="showPop(1)" class="closeX">&times;</a>
+                            <a href="#none" onclick="return showPop(2);" class="closeX" aria-label="닫기">&times;</a>
                             <p class="tit">
                                 개설 교과목
                             </p>
@@ -576,6 +576,22 @@
    </footer>
 
    <script>
+        // 레이어 팝업 열기/닫기 (showPop(2) : 개설과목) //
+        function showPop(num) {
+            $('#popup' + num).stop(true, true).fadeToggle(200);
+            return false;
+        }
+
+        // 레이어 바깥(어두운 배경) 클릭 시 닫기 //
+        $('.pop_wp').on('click', function (e) {
+            if (e.target === this) $(this).stop(true, true).fadeOut(200);
+        });
+
+        // ESC 키로 닫기 //
+        $(document).on('keydown', function (e) {
+            if (e.key === 'Escape') $('.pop_wp:visible').stop(true, true).fadeOut(200);
+        });
+
         // 우측 퀵 배너: 해당 단으로 부드럽게 이동 //
         $(".quick a[href^='#'], .quick area[href^='#']").on('click', function (e) {
             var $target = $($(this).attr('href'));
