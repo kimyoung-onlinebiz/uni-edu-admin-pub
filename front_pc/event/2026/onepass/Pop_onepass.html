@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1600px"/>
+    <title>김영평생교육원</title>
+    <link rel="stylesheet" href="../../../assets/css/common.css?v=1.0">
+    <link rel="stylesheet" href="../../../assets/css/main.css?v=1.0">
+    <link rel="stylesheet" href="../../../assets/css/sub.css?v=1.0">
+    <link rel="stylesheet" href="../../../assets/css/swiper-bundle.min.css">
+    <link rel="preload" href="/assets/font/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+    <script src="../../../assets/js/jquery-3.7.1.min.js"></script>
+    <script src="../../../assets/js/swiper-bundle.min.js"></script>
+    <script src="../../../assets/js/script.js"></script>
+    <script src="../../../assets/js/swiper.js"></script>
+</head>
+<body>
+
+    <form id="frm">
+<link rel="stylesheet" href="style.css">
+<!-- 개인정보 수집 팝업 -->
+<div class="pop_apply">
+	<div class="header">
+		<h1>상담신청</h1>
+		<p>메가스터디교육그룹의 김영평생교육원과 김영편입이 만든 원패스<br />
+			낮은 내신과 수능으로 접어둔 in Seoul 주요 대학 진학의 꿈을 현실로 이루어 드립니다. 
+		</p>
+	</div>
+	
+	<div class="apply_content">
+		<ul class="apply_info">
+			<li>입력하신 정보는 상담신청 이외의 목적으로 사용되지 않습니다.</li>
+			<li>정확한 접수를 위하여 빠짐없이 기재하여 주시기 바랍니다.</li>
+		</ul>
+		<div class="table_section">
+			<h2>기본정보</h2>
+			<table class="view_table">
+				<caption>기본정보 입력</caption>
+				<colgroup>
+					<col>
+					<col>
+					<col>
+					<col>
+				</colgroup>
+				<tr>
+					<th scope="row">이름</th>
+					<td><input type="text" id="Name" name="Name"></td>
+					<th scope="row">생년월일</th>
+					<td>
+						
+                        <input type="text" class="numberOnly" name="Birth1" id="Birth1" placeholder="년(4자)" maxlength="4" style="width:100px"/>
+						<select name="Birth2" id="Birth2">
+							<option value="">월 선택</option>
+							<option value="01">1</option>
+							<option value="02">2</option>
+							<option value="03">3</option>
+                            <option value="04">4</option>
+                            <option value="05">5</option>
+                            <option value="06">6</option>
+                            <option value="07">7</option>
+                            <option value="08">8</option>
+                            <option value="09">9</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+						</select>
+                        <input type="text" class="numberOnly" name="Birth3" id="Birth3" placeholder="일" maxlength="2" style="width:100px"/>
+						
+					</td>
+				</tr>
+				<tr>
+					<th scope="row">연락처</th>
+					<td><input type="tel" class="numberOnly" id="Tel" name="Tel" placeholder="-빼고 입력해 주세요." maxlength="11"/></td>
+					<th scope="row">성별</th>
+					<td>
+						<ul>
+							<li>
+								<label>
+									<input type="radio" name="Gender" value="M"> 남
+								</label>
+							</li>
+							<li>
+								<label>
+									<input type="radio" name="Gender" value="F"> 여
+								</label>
+							</li>
+						</ul>
+					</td>
+				</tr>
+				<tr>
+					<th scope="rpw">주소</th>
+					<td colspan="3">
+						<input type="text" class="width_70" id="ZipCode" name="ZipCode" readonly="readonly"><button onclick="execKakaoPostcode(); return false;" class="btn primary">우편번호 검색</button>
+						<input type="text" class="width_250" id="Addr1" name="Addr1" readonly="readonly">
+						<input type="text" class="width_250" id="Addr2" name="Addr2" placeholder="상세주소를 입력하세요.">
+					</td>
+				</tr>
+				<tr>
+					<th>이메일</th>
+					<td colspan="3">
+						<input type="text" placeholder="이메일 입력" id="Email1" name="Email1" /> @ <input type="text" placeholder="직접입력" id="Email2" name="Email2" />
+						<select id="EmailSelect" name="EmailSelect">
+							<option value="">선택하세요</option>			
+							<option value="naver.com">naver.com</option>
+							<option value="daum.net">daum.net</option>
+							<option value="hanmail.net">hanmail.net</option>
+							<option value="nate.com">nate.com</option>
+							<option value="gmail.com">gmail.com</option>
+							<option value="hotmail.com">hotmail.com</option>
+						</select>
+					</td>
+				</tr>
+			</table>
+		</div>
+
+		<div  class="table_section">
+			<h2>학력정보</h2>
+			<table class="view_table">
+				<caption>학력정보 입력</caption>
+				<colgroup>
+					<col>
+					<col>
+					<col>
+					<col>
+				</colgroup>
+				<tr>
+					<th scope="row">출신고교</th>
+					<td><input type="text" name="School" id="School" class="width_90"/> 고등학교</td>
+					<th scope="row">출신고교 형태</th>
+					<td>
+						<ul>
+							<li>
+								<label>
+									<input type="radio" name="SchoolType" value="일반고"/> 일반고
+								</label>
+							</li>
+							<li>
+								<label>
+									<input type="radio" name="SchoolType" value="특성화고" /> 특성화고
+								</label>
+							</li>
+							<li>
+								<label>
+									<input type="radio" name="SchoolType" value="특목고"/> 특목고
+								</label>
+							</li>
+							<li>
+								<label>
+									<input type="text" name="SchoolTypeEtc" placeholder="기타입력" maxlength="50"/>
+								</label>
+							</li>
+						</ul>
+					</td>
+				</tr>
+				<tr>
+					<th scope="row">검정고시<br /><strong>(해당자 기재)</strong></th>
+					<td colspan="3">
+						
+                        <input type="text" class="numberOnly" name="ExamYear" id="ExamYear" placeholder="년(4자)" maxlength="4" style="width:100px"/>
+						<select name="ExamMonth" id="ExamMonth">
+							<option value="">월 선택</option>
+							<option value="01">1</option>
+							<option value="02">2</option>
+							<option value="03">3</option>
+                            <option value="04">4</option>
+                            <option value="05">5</option>
+                            <option value="06">6</option>
+                            <option value="07">7</option>
+                            <option value="08">8</option>
+                            <option value="09">9</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+						</select>
+					</td>
+				</tr>
+				<tr>
+					<th scope="row">학위 취득 후<br />진로계획</th>
+					<td colspan="3">
+						<ul>
+							<li>
+								<label>
+									<input type="radio" name="Plan" value="대학편입"/> 대학편입
+								</label>
+							</li>
+							<li>
+								<label>
+									<input type="radio" name="Plan" value="대학원진학"/> 대학원진학
+								</label>
+							</li>
+							<li>
+								<label>
+									<input type="radio" name="Plan" value="취업"/> 취업
+								</label>
+							</li>
+							<li>
+								<label>
+									<input type="radio" name="Plan" value="유학"/> 유학
+								</label>
+							</li>
+							<li>
+								 <input type="text" name="PlanEtc" placeholder="기타입력" class="width_250" maxlength="50"/>
+							</li>
+						</ul>
+					</td>
+				</tr>
+			</table>
+		</div>
+		<div class="privacy_check">
+			<label>
+				<span>개인정보 수집 및 이용 동의<strong>(필수)</strong></span>
+				<input id="cbPrivacyAgree" type="checkbox" value="Y" />
+			</label>
+			<dl class="layer_privacy"> <!-- displayB 클래스 삭제 시 화면에 없어짐 -->
+				<dt><strong>개인정보 수집 및 이용 동의</strong></dt>
+				<dd>
+					<a href="#none" class="layer_close" aria-label="닫기"></a>
+					상담신청을 위한 주민등록번호(외국인 등록번호)는 학점인정 등에 관한 법률 시행령에 의거 학점인정, 학력인정, 학위수여에 관한 업무를 하기 위해 입력이 필요합니다.
+				귀하께서는 개인정보 제공 및 활용에 거부할 권리가 있습니다.
+				거부에 따른 불이익 : 개인정보 제공사항은 원패스 접수 및 상담에 반드시 필요한 사항으로 거부하실 경우 상담신청이 불가함을 알려드립니다.
+
+					<table class="view_table marginT16">
+						<caption>개인정보 수집 및 이용 동의 내역</caption>
+						<colgroup>
+							<col>
+							<col>
+							<col style="width:40%">
+						</colgroup>
+						<tr>
+							<th scope="col" class="align_center">항목</th>
+							<th scope="col" class="align_center">목적</th>
+							<th scope="col" class="align_center">보유기간</th>
+						</tr>
+						<tr>
+							<td>성명(한글)</td>
+							<td>본인식별절차에 이용</td>
+							<td rowspan="5">
+								수집한 개인정보는
+								보유 및 이용목적이  달성된 후에는
+								해당정보를 지체 없이 파기되며
+								보관기간은 1년입니다. 
+							</td>
+						</tr>
+						<tr>
+							<td>생년월일 및 성별</td>
+							<td>본인식별절차에 이용</td>
+						</tr>
+						<tr>
+							<td>연락처(핸드폰), 주소</td>
+							<td>공지, 서비스 정보 제공</td>
+						</tr>
+						<tr>
+							<td>출신학교</td>
+							<td>지원자격 확인</td>
+						</tr>
+						<tr>
+							<td>진로계획</td>
+							<td>프로그램 참여 목적 점검</td>
+						</tr>
+					</table>
+				</dd>
+			</dl>
+			<a href="javascript:Apply();" class="btn_applyForm primary btn">상담신청 제출하기</a>
+		</div>
+
+	</div>
+</div>
+<!-- //개인정보 수집 팝업 -->
+
+</form>
+
+<script>
+    // 개인정보 수집 및 이용 동의 체크 시 안내 레이어 열기, 체크 해제 시 닫기 //
+    $('#cbPrivacyAgree').on('change', function () {
+        $('.layer_privacy').toggleClass('displayB', this.checked);
+    });
+
+    // 레이어 닫기 버튼 //
+    $('.layer_privacy .layer_close').on('click', function (e) {
+        e.preventDefault();
+        $('.layer_privacy').removeClass('displayB');
+    });
+</script>
+
+</body>
+</html>
