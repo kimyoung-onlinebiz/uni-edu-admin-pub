@@ -1,0 +1,135 @@
+﻿@charset "UTF-8";
+
+/* 한국어교원 패키지 */
+
+.kTeacher_20260112 { width:100%; overflow:hidden; text-align:center; }
+.kTeacher_20260112 a { transition:all .2s; }
+.kTeacher_20260112 .top { position:relative; width:100%; height:766px; background:url(https://cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacher_20260112/images/topBg.jpg) no-repeat center; background-size:cover; overflow:hidden; }
+.kTeacher_20260112 .content { position:relative; width:1200px; margin:0 auto; text-align:center; }
+.kTeacher_20260112 .topTxt > li:nth-child(1) { margin-top:100px; animation:fadeUp .4s .2s ease-out both; }
+.kTeacher_20260112 .topTxt > li:nth-child(2) { margin-top:25px; animation:fadeUp .4s .6s ease-out both; }
+.kTeacher_20260112 .topTxt > li:nth-child(3) { margin-top:30px; animation:blur .4s .9s ease-out both; }
+.kTeacher_20260112 .topTxt > li:nth-child(4) { margin-top:25px; animation:blur .4s 1.2s ease-out both; }
+.kTeacher_20260112 .topTxt > li:nth-child(5) { margin:54px 0 0 240px; animation:width .3s 1.5s ease-out both; overflow:hidden; }
+
+.kTeacher_20260112 .topImg li { position:absolute; }
+.kTeacher_20260112 .topImg li:first-child { right:290px; bottom:265px; animation:left .4s 2s ease-out both, upDown .8s 2.5s ease-out infinite; }
+.kTeacher_20260112 .topImg li:nth-child(2) { left:80px; bottom:107px; animation:right .5s 1.4s ease-out both; }
+.kTeacher_20260112 .topImg li:nth-child(3) { right:110px; bottom:45px; animation:scale .1s 2.4s ease both; }
+.kTeacher_20260112 .topImg li:nth-child(4) { right:110px; bottom:91px; animation:left .5s 1.8s ease-out both; }
+
+/* 따라다니는 메뉴 */
+.kTeacher_20260112 .floatingMenu { position:fixed; right:0; bottom:80px; z-index:1000; }
+.kTeacher_20260112 .floatingMenu ul { width:177px; }
+.kTeacher_20260112 .floatingMenu ul li:first-child { background:url(https://cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacher_20260112/images/aside_01.png) no-repeat; width:177px; height:341px; padding-top:148px; position:relative; }
+.kTeacher_20260112 .floatingMenu ul li:first-child a.link { display:block; width:144px; height:34px; background:#ffef17; border-radius:5px; margin:0 0 0 20px; }
+.kTeacher_20260112 .floatingMenu ul li:first-child a.link:hover { background:#b1ff82; }
+.kTeacher_20260112 .floatingMenu ul li:first-child a.benefitLink { position:absolute; left:0; top:190px; width:177px; height:150px; }
+
+/* 한국어교원 설명 */
+.kTeacher_20260112 .section_01 { position:relative; height:320px; background:url(https://cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacher_20260112/images/section01_bg.jpg) no-repeat; background-size:cover; padding:60px 0 0; }
+
+/* 구매영역 */
+.kTeacher_20260112 .section_02 { background:#eef2e6; padding:120px 0; }
+.package_design .package_title > strong span { color:#009503; }
+.badge.blue { color:#157f17; border:1px solid #157f17; }
+.product_PackageList dl { text-align:left; }
+.product_PackageList .btn { color:#009503; }
+.product_PackageList .btn.primary { border-color:#009503; background:#009503; }
+.product_PackageList .btn.primary:hover { border-color:#007e02; background:#007e02; }
+
+/* 친구추천 이벤트 */
+.kTeacher_20260112 .event { background-color:#e6efff; position:relative; padding-bottom:200px; }
+.kTeacher_20260112 .event .btn { position:absolute; bottom:-90px; left:50%; margin-left:-300px; width:600px; height:90px; background:#244cf2; border-radius:10px; display:block; transition:all .3s; }
+.kTeacher_20260112 .event .btn:hover { background:#000; }
+
+/* con07 : 혜택 */
+.con07 { background-color:#28282d; }
+.con07 ul { position:absolute; top:280px; }
+.con07 ul li { float:left; padding-left:66px; }
+.con07 ul li:first-child { padding-left:20px; }
+.con07 li a img { transition:all .15s; }
+.con07 li a:hover img { transform:scale(1.05); }
+
+/* 편입준비생 혜택 */
+.packageTitle { text-align:center; padding:0px 0 48px; }
+.packageTitle span { font-size:24px; }
+.packageTitle h5 { font-size:52px; padding:8px 0 10px; font-weight:700; letter-spacing:-2px; }
+
+.bg_01 { padding-top:120px; text-align:center; }
+.bg_01 .packageTitle { padding-bottom:0; }
+.bg_01 .inner { margin-top:-30px; }
+.bg_01 .btn_area { display:flex; justify-content:center; gap:24px; margin-bottom:110px; }
+.bg_01 .btn_area li { width:360px; height:60px; }
+.bg_01 .btn_area li a { display:block; width:360px; height:60px; font-size:18px; line-height:58px; }
+
+
+@keyframes scale {
+	0% {
+		transform: scale(2);
+		opacity:0;
+	}
+	100% {
+        transform: scale(1);
+		opacity:1;
+	}
+}
+
+@keyframes blur {
+    0% { opacity:0; filter:blur(8px); }
+    100% { opacity:1; filter:blur(0); }
+}
+
+@keyframes fadeUp {
+	0% {
+		opacity:0;
+		transform:translateY(25%)
+	}
+	100% {
+		opacity:1;
+		transform:translateY(0)
+	}
+}
+@keyframes left {
+	0% {
+		opacity:0;
+		transform-origin:0% 100%;
+		transform:rotate(-15deg)
+	}
+	100% {
+		opacity:1;
+		transform:rotate(0)
+	}
+}
+@keyframes right {
+	0% {
+		opacity:0;
+		transform-origin:100% 100%;
+		transform:rotate(15deg)
+	}
+	100% {
+		opacity:1;
+		transform:rotate(0)
+	}
+}
+
+@keyframes width {
+	0% {
+		width:0;
+	}
+	100% {
+		width:721px;
+	}
+}
+
+@keyframes upDown {
+	0% {
+    transform: translateY(0%);
+	}
+	50% {
+		transform: translateY(-15%);
+	}
+	100% {
+		transform: translateY(0%);
+	}
+}
