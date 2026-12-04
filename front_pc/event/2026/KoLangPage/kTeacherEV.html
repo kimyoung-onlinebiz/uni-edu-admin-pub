@@ -232,263 +232,128 @@
 
    <main class="fullpage_layout">
 
-    <!-- 한국어과정_오프라인수업 -->
-	<link rel="stylesheet" type="text/css" href="style.css"/>
-    <!-- 페이지 -->
-	<div class="kTeacherEV">
-		<!-- 상단신청바 -->
-		<div class="applyBar simple">
-			<div class="apply_box">
-				<p class="apply_tit">
-					<strong>한국어교원</strong> 최단기간 취득과정
-					<span>☎ 빠른 상담 1899-7566</span>
-				</p>
-				<div class="apply_form">
-					<label for="userName" class="blind">이름</label>
-					<input type="text" name="userName" id="userName" maxlength="7" placeholder="이름">
-					<label for="phone" class="blind">전화번호</label>
-					<input type="text" name="phone" id="phone" class="number" maxlength="14" inputmode="numeric" placeholder="전화번호 (- 없이 숫자만)">
-					<span class="agree">
-						<input type="checkbox" id="termsPrivacy">
-						<label for="termsPrivacy">개인정보 수집·이용 동의</label>
-						<a href="../../../popup/PopAgree.html" onclick="window.open(this.href, 'popAgree', 'width=400,height=560,left=' + ((screen.width-400)/2) + ',top=' + ((screen.height-560)/2)); return false;">보기</a>
-					</span>
-				</div>
-				<a href="#none" id="quickQNAReg" class="apply_btn">상담신청</a>
-				<button type="button" class="apply_close" aria-label="상담신청 닫기" onclick="this.closest('.applyBar').classList.add('closed');"></button>
-			</div>
-		</div>
-		<!-- quick_menu -->
-		<div class="quick_menu">
-			<ul class="menu_box">
-				<li><a href="#con01" onclick="fnMove('1'); return false;">런칭 특가 확인</a></li>
-				<li><a href="#con03" onclick="fnMove('3'); return false;">한국어교원이란?</a></li>
-				<li><a href="#con06" onclick="fnMove('6'); return false;">체계적인 학습 관리</a></li>
-				<li><a href="#con07" onclick="fnMove('7'); return false;">친구 추천 이벤트</a></li>
-			</ul>
-			<a href="https://pf.kakao.com/_ixlWPj" class="kakao_btn"><img src="images/kakao.png" alt="카카오톡 상담"></a>
-			<a href="#con00" class="top_btn" onclick="fnMove('0'); return false;"><img src="images/top_btn.png" alt="맨 위로"></a>
-		</div>
-        <!-- visual -->
-		<div class="visual_wp" id="con00">
-			<div class="inner_1200">
-				<p class="megagroup"><img src="images/logo.png" alt="메가스터디그룹"></p>
-				<p class="top_tx01"><img src="images/visual_toptx_260618.png" alt="2027년 1월 오프라인 실습 전환 확정!"></p>
-				<p class="top_tit"><img src="images/visual_tit_260618.png" alt="2026년 온라인 실습 마지막 수강 기회!"></p>
-				<p class="top_table"><img src="images/visual_table.png" alt="변경 전(2026년 까지) 100% 온라인: 강의참관 = 동영상 시청, 모의수업 = 실시간 ZOOM → 변경 후(2027.1.1부터) 오프라인 수업: 강의참관 = 한국어수업 현장, 모의수업 = 오프라인 수업"></p>
-                <p class="visual_img"><img src="images/visual_img_260618.png" alt=""></p>
-				<ul>
-					<li><img src="images/visual_li01_260618.png" alt="지금 시작하면 늦지 않나요? 한국어실습 선이수 조건: 1영역+3영역 이론 8과목 수강 후 실습 가능 (1영역 최소 1과목 포함)"></li>
-					<li><img src="images/visual_li02_260618.png" alt="지금 시작하면 온라인 실습 가능! 지금 바로 시작하세요! 마지막 할인 이벤트! 1영역/3영역 이론 8과목 + 온라인 실습 1과목"></li>
-				</ul>
-				<p class="emoji"><img src="images/visual_li02_Emoji.png" alt=""></p>
-			</div>				
-		</div>       
-		<!-- con01: 수강신청 -->
-		<div class="con01" id="con01" style="display:none;">
-			<div class="inner_1200">
-				<p class="con_tit"><img src="images/con01_tit.png" alt="런칭 기념 할인 특가"></p>
-				<!-- 패키지 리스트 -->
-				<div>
-				    <ol class="package_list">
-						<!-- 이론+실습 한학기 패키지 -->                   
-				        <li>
-                            <span class=""></span>
-					        <dl>
-						        <dt>
-							        <span>01</span><strong class="all_pack">이론+실습<br>한학기 패키지</strong>
-						        </dt>
-						        <dd>
-							        <ul class="subject_name">
-								        <li>이론 6과목 + 실습 1과목</li>
-							        </ul>
-							        <ul class="subject_pay">
-								        <li>
-									        정가 <del>2,600,000</del>원
-								        </li>
-								        <li>
-									        할인가 <strong>550,000</strong> 원
-								        </li>
-							        </ul>                                    
-							        <ul class="apply_section">
-                                        
-								        <li><a href="javascript:goCounsel('KoLangPage');" style="background:#00624e;">상담신청</a></li>
-							        </ul>
-									<ul class="subject_noti">
-										<li>과제, 토론 1회</li>
-										<li>과제 가이드 제공</li>
-										<li>수강 가이드 제공</li>
-										<li>미수료 시 재수강</li>
-									</ul>	                                                        
-						        </dd>
-					        </dl>
-				        </li>
-						<!-- 이론 한학기 패키지 -->
-						<li>
-                            <span class=""></span>
-					        <dl>
-						        <dt>
-							        <span>02</span><strong class="all_pack">이론<br>한학기 패키지</strong>
-						        </dt>
-						        <dd>
-							        <ul class="subject_name">
-								        <li>이론 7과목</li>
-							        </ul>
-							        <ul class="subject_pay">
-								        <li>
-									        정가 <del>2,100,000</del>원
-								        </li>
-								        <li>
-									        할인가 <strong>175,000</strong> 원
-								        </li>
-							        </ul>                                    
-							        <ul class="apply_section">
-                                        
-								        <li><a href="javascript:goCounsel('KoLangPage');" style="background:#00624e;">상담신청</a></li>
-							        </ul>
-									<ul class="subject_noti">
-										<li>과제, 토론 1회</li>
-										<li>과제 가이드 제공</li>
-										<li>수강 가이드 제공</li>
-										<li>미수료 시 재수강</li>
-									</ul>	                                                        
-						        </dd>
-					        </dl>
-				        </li>
-						<!-- 이론 한과목 패키지 -->
-				        <li>
-                            <span class=""></span>
-					        <dl>
-						        <dt>
-							        <span>03</span><strong class="all_pack">이론<br>한과목 패키지</strong>
-						        </dt>
-						        <dd>
-							        <ul class="subject_name">
-								        <li>이론 1과목</li>
-							        </ul>
-							        <ul class="subject_pay">
-								        <li>
-									        정가 <del>300,000</del>원
-								        </li>
-								        <li>
-									        할인가 <strong>30,000</strong> 원
-								        </li>
-							        </ul>                                    
-							        <ul class="apply_section">
-                                        
-								        <li><a href="javascript:goCounsel('KoLangPage');" style="background:#00624e;">상담신청</a></li>
-							        </ul>
-									<ul class="subject_noti">
-										<li>과제, 토론 1회</li>
-										<li>과제 가이드 제공</li>
-										<li>수강 가이드 제공</li>
-										<li>미수료 시 재수강</li>
-									</ul>	                                                        
-						        </dd>
-					        </dl>
-				        </li>
-						<!-- 외국어로서의 한국어 교육실습 -->
-				        <li>
-                            <span class=""></span>
-					        <dl>
-						        <dt>
-							        <span>04</span><strong class="all_pack">외국어로서의<br>한국어 교육실습</strong>
-						        </dt>
-						        <dd>
-							        <ul class="subject_name">
-								        <li>실습 1과목</li>
-							        </ul>
-							        <ul class="subject_pay">
-								        <li>
-									        정가 <del>800,000</del>원
-								        </li>
-								        <li>
-									        할인가 <strong>400,000</strong> 원
-								        </li>
-							        </ul>                                    
-							        <ul class="apply_section">
-                                        
-								        <li><a href="javascript:goCounsel('KoLangPage');" style="background:#00624e;">상담신청</a></li>
-							        </ul>
-									<ul class="subject_noti">
-										<li>100% 온라인 진행</li>
-										<li>참관수업 무료제공</li>
-										<li>수강 가이드 제공</li>
-										<li>과제 가이드 제공</li>
-									</ul>	                                                        
-						        </dd>
-					        </dl>
-				        </li>
-			    	</ol>
-		    	</div>
-				<!--//패키지 리스트 -->
-			</div>
-		</div>
-		<!-- con02: 수요급증 -->
-		<div class="con02">
-			<div class="inner_1200">
-				<p class="con_tit"><img src="images/con02_tit.png" alt="K-콘텐츠의 글로벌 확산으로 한국어 학습 수요 급증"></p>
-				<p><img src="images/con02_img.png" alt="다문화 인구 수 증가추세: 2020년 74만, 2030년 121만, 2040년 168만, 2050년 216만(자료 출처: 한국보건사회연구원). 한국어능력시험(TOPIK) 응시자 2020~2025년 증가(자료 출처: 교육부). 전 세계 세종학당 87개국 252개소로 확대되어 운영 - 2025년 세종학당 9개국 11개소 추가 지정(2030년까지 350개소 이상 확대 목표). 한국어 교육 과정 확대, 정규·비정규 한국어 수업 증가, 한국어교원 인력 수요의 장기적 확대. 지역별 세종학당: 아메리카 14개국 33개소, 유럽 28개국 58개소, 아시아 30개국 141개소, 아프리카 13개국 15개소, 오세아니아 2개국 5개소(자료 출처: 문화체육관광부 2025.06 기준)"></p>
-			</div>
-		</div>
-		<!-- con03: 한국어 교원이란? -->
-		<div class="con03" id="con03">
-			<div class="inner_1200">
-				<p><img src="images/con03_tit.png" alt="한국어교원이란? 국어를 모어(母語)로 사용하지 않는 외국인 및 재외동포에게 한국어를 교육할 수 있는 전문 인력을 의미합니다. 국어기본법 제19조에 따라, 문화체육관광부 장관이 정해진 법정 요건을 갖춘 사람에게 한국어교원 자격을 부여하는 제도입니다."></p>
-			</div>
-		</div>
-		<!-- con04: 자격증 등급 -->
-		<div class="con04">
-			<div class="inner_1200">
-				<p style="padding: 100px 0 30px;"><img src="images/con04_tit.png" alt="한국어교원 자격증 등급"></p>
-				<p><img src="images/con04_img.png" alt="한국어교원 자격은 신청자의 등급과 요건에 따라 구분됩니다. 1급: 2급 자격 취득 후 승급 가능, 실무 경력 심사 필요. 2급: 시험 없이 취득 가능한 국가자격과 정식 학위과정, 온라인 과목 이수 후 별도의 국가시험 없이 취득 가능. 3급: 비 학위과정, 양성과정 이수 후 국가 시험 응시"></p>
-			</div>			
-		</div>
-		<!-- con05: 취득방법,활동분야 -->
-		<div class="con05">
-			<div class="inner_1200">
-				<p style="padding: 110px 0;"><img src="images/con05_img.png" alt="한국어교원 2급 취득 방법 - 4년제 대학 졸업자: 한국어학 48학점(전공필수 포함) 이수 시 / 전문대학 &amp; 고등학교 졸업자: 한국어학 전공 학사학위 진행 + 한국어학 48학점(전공필수 포함) 이수 시. 한국어교원 취득 후 다양한 활동 분야: 외국인 근로자 센터, 한국어 수업이 개설된 초중고교, 다문화 가족지원센터, 한국어를 가르치는 국내외 정부기관, 국내외 대학·대학부설기관, 세종학당·한글학교·한글문화원, 해외 진출 기업체, 일반 사설 어학원"></p>
-			</div>			
-		</div>
-		<div class="practicum_01" style="background-color: #e1fff9;">
-			<div class="inner_1200">
-				<p style="padding: 110px 0;"><img src="images/practicum01.png" alt="외국어로서의 한국어교원 실습 과정 개설 - (실습) 지역 상관없이, 100% 온라인으로 편리하게 이수하세요! 참관비 0원, 추가 비용 없음, 100% 온라인 진행, 모의수업·참관수업 포함. 한국어교원 2급을 준비하면서 가장 부담되는 과정, 바로 실습 아닐까요? 오프라인 출석은 어떻게 해야 할까? 참관수업을 위해 먼 곳까지 가야 할까? 직장과 병행하며 실습이 가능할까? 비용은 얼마나 들까?"></p>
-			</div>
-		</div>
-		<div class="practicum_02">
-			<div class="inner_1200">
-				<p style="padding: 110px 0;"><img src="images/practicum02.png" alt="이제 걱정 하지 마세요! 쉽고 빠른 실습 완성! 모의수업·참관수업 온라인 진행, 참관 일지 및 실습 관련 서류 온라인 제출. 한눈에 보는 실습 진행 방식 비교 - 김영평생교육원 vs 타 교육원: 수업 방식 100% 온라인 vs 오프라인 출석 최대 10회 이상, 참관 수업 자체 제작 영상 vs 자체 영상 부재 또는 일부 외부 영상 활용, 참관일지 제출 온라인 제출 vs 우편 발송 또는 오프라인 제출, 추가 비용 수강료 외 추가비용 없음 vs 참관비·교통비 등 발생 가능, 지역 제한 전국 어디서나 가능 vs 지역별 제한 가능. 숨은 비용 없이, 깔끔하고 간편하게! 수강료 외 추가 비용 걱정 없이 실습을 진행하세요. ※ 국립국어원 지침 또는 운영 정책에 따라 오프라인 전환 시 참관비가 별도로 발생할 수 있습니다."></p>
-			</div>
-		</div>
-		<!-- con06: 체계적인 학습관리 -->
-		<div class="con06" id="con06">
-			<div class="inner_1200">
-				<p class="con_tit"><img src="images/con06_tit.png" alt="메가스터디그룹 - 외국어로서의 한국어학 &amp; 한국어교원 2급, 김영평생교육원은 다릅니다. 끝까지 책임지는 체계적인 학습 관리"></p>
-				<p style="padding-bottom: 110px;"><img src="images/con06_img.png" alt="전문가가 별도로 전담하는 올케어관리 시스템(학습전문: 자격증 취득까지 문제없이!, 행정전문: 수강 중 궁금한 내용은 언제든!, 기술전문: 장애 발생 시 빠른 원격!), 학사일정 SMS 자동 안내 서비스(수강관련안내, 시험일정안내, 토론안내), 모바일 100% 출석 인정(언제 어디서나 모바일로 간편하게 출석), 미수료 걱정 없는 학습 지원(출석100%, 정기고사 응시 후 미수료 시 재수강 무제한 무료), 수강신청 시 7종 학습가이드 제공(모범 과제, 토론 제출 가이드, 실습 일지 작성 가이드, 시험 응시 가이드, 사회복지사 자격증 신청 가이드 등), 민간자격증 20종 무료 수강(원격과목 이수만으로도 취득되는 민간자격증으로 스펙업)"></p>
-			</div>			
-		</div>
-		<!-- 친구추천 이벤트 -->
-		<div class="event" id="con07">
-			<div class="inner_1200">
-				<img src="images/ev_img.png" alt="친구 추천 이벤트 - 김영평생교육원을 친구에게 추천하면 백화점 상품권을 무제한으로 쏩니다! 추천한 사람: 신세계 상품권 30,000원, 초대 횟수 제한 없이 무제한 참여. 추천받은 사람: 신세계 상품권 10,000원, 회원가입 시 추천인 ID 등록으로 신청">
-				<p class="btn"><a href="#none"><img src="images/ev_btn.png" alt="친구추천 event 바로가기"></a></p>
-			</div>
-		</div>
-		<!-- con08: 전문학습설계 -->
-		<div class="con08">
-			<div class="inner_1200">
-				<p class="pt110"><img src="images/con08_img.png" alt="학위 및 자격증 취득 전문 학습설계 - 1:1 맞춤형 학습설계부터 취득까지 안내 해드립니다! 전화 및 SNS 실시간 소통, 학위/자격증 전문 1:1 관리 진행, 맞춤형 최단기 취득 설계, 취득 완료까지 전문관리"></p>
-			</div>
-		</div>
-		<!-- bottom_bn -->
-		<div class="bottom_bn">
-			<div class="inner_1200">
-				<p class="pt80"><img src="images/bottom_tx.png" alt="수강생이 믿고 선택한 교육원, 메가스터디그룹이 만든 김영평생교육원. 전문 컨설턴트의 1:1 밀착 관리로 학위·자격 취득부터 취업·편입·대학원 진학까지 함께합니다. 관리·학습 프로그램 만족도 1위 - 수강생 96%가 &quot;추천하고 싶다&quot;고 응답(2024년도 수강생 설문조사 기준)"></p>
-			</div>
-		</div>
-	</div>
-    <!-- //페이지 -->
-    <!-- //한국어과정_오프라인수업 -->
+        <!-- 한국어과정_오프라인수업 -->
+        <link rel="stylesheet" type="text/css" href="style.css"/>
+        <div class="evt_wp">
+            <!-- 상단신청바 -->
+            
+            <div class="applyBar simple">
+                <div class="apply_box">
+                    <p class="apply_tit">
+                        <strong>한국어교원</strong> 최단기간 취득과정
+                        <span>☎ 빠른 상담 1899-7566</span>
+                    </p>
+                    <div class="apply_form">
+                        <label for="userName" class="blind">이름</label>
+                        <input type="text" name="userName" id="userName" placeholder="이름">
+                        <label for="phone" class="blind">전화번호</label>
+                        <input type="text" name="phone" id="phone" class="number" inputmode="numeric" placeholder="전화번호 (- 없이 숫자만)">
+                        <span class="agree">
+                            <input type="checkbox" id="termsPrivacy">
+                            <label for="termsPrivacy">개인정보 수집·이용 동의</label>
+                            <a href="../../../popup/PopAgree.html" onclick="window.open(this.href, 'popAgree', 'width=400,height=560,left=' + ((screen.width-400)/2) + ',top=' + ((screen.height-560)/2)); return false;">보기</a>
+                        </span>
+                    </div>
+                    <a href="#none" id="quickQNAReg" class="apply_btn">상담신청</a>
+                    <button type="button" class="apply_close" aria-label="상담신청 닫기" onclick="this.closest('.applyBar').classList.add('closed');"></button>
+                </div>
+            </div>
+            <!-- 빠른상담 //-->
+
+            <!-- quick_menu -->
+            <div class="quick_menu">
+                <ul class="menu_box">
+                    <li><a href="javascript:;" onclick="fnMove('1');">런칭 특가 확인</a></li>
+                    <li><a href="javascript:;" onclick="fnMove('3');">한국어교원이란?</a></li>
+                    <li><a href="javascript:;" onclick="fnMove('6');">체계적인 학습 관리</a></li>
+                    <li><a href="javascript:;" onclick="fnMove('7');">친구 추천 이벤트</a></li>
+                </ul>
+                <button class="kakao_btn">
+                    <a href="http://pf.kakao.com/_ixlWPj"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/kakao.png" alt="카카오톡 상담"></a>
+                </button>
+                <button class="top_btn">
+                    <a href="javascript:;" onclick="fnMove('0');"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/top_btn.png" alt="TOP"></a>
+                </button>
+            </div>          
+            <!--//260618추가: visual -->
+            
+            <!--260618추가: visual//-->
+            <!-- visual 20261120 변경 -->
+            <div class="visual_wp" id="con00">  
+                <div class="inner_1200">
+                    <p class="megagroup"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/logo.png"></p>
+                    <p class="top_tx01"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/visual_toptx.png"></p>
+                    <p class="top_tit"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/visual_tit.png"></p>
+                    <p class="visual_img"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/visual_img.png"></p>
+                    <ul>
+                        <li><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/visual_li01.png"></li>
+                        <li><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/visual_li02.png"></li>
+                        <li><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/visual_li03.png"></li>
+                    </ul>       
+                </div>              
+            </div>
+            
+            <!-- con02: 수요급증 -->
+            <div class="con02">
+                <div class="inner_1200">
+                    <p class="con_tit"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/con02_tit.png" alt="한국어 학습 수요 급증"></p>
+                    <p><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/con02_img.png"></p>
+                </div>
+            </div>
+            <!-- con03: 한국어 교원이란? -->
+            <div class="con03" id="con03">
+                <div class="inner_1200">
+                    <p><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/con03_tit.png" alt="한국어 교원이란?"></p>
+                </div>
+            </div>
+            <!-- con04: 자격증 등급 -->
+            <div class="con04">
+                <div class="inner_1200">
+                    <p style="padding: 100px 0 30px;"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/con04_tit.png" alt="한국어 학습 수요 급증"></p>
+                    <p><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/con04_img.png" alt="자격증 등급"></p>
+                </div>			
+            </div>
+            <!-- con05: 취득방법,활동분야 -->
+            <div class="con05">
+                <div class="inner_1200">
+                    <p style="padding: 110px 0;"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/con05_img.png" alt="취득방법,활동분야"></p>
+                </div>			
+            </div>
+            <!-- 260319추가 -->
+            
+            <div class="practicum_02">
+                <div class="inner_1200">
+                    <p style="padding: 110px 0;"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/practicum02.png" alt="실습진행 방식 비교"></p>
+                </div>
+            </div>
+            <!--//260319추가 -->
+            <!-- con06: 체계적인 학습관리 -->
+            <div class="con06" id="con06">
+                <div class="inner_1200">
+                    <p class="con_tit"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/con06_tit.png" alt="체계적인 학습관리"></p>
+                    <p style="padding-bottom: 110px;"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/con06_img.png" alt="취득방법,활동분야"></p>
+                </div>			
+            </div>
+            <!-- 친구추천 이벤트 -->
+            <div class="event" id="con07">
+                <div class="inner_1200">
+                    <img src="//cdn.kystudy.co.kr/User/Content/images/event/2024/Social_240307/images/ev_img.png" alt="친구추천이벤트">
+                    <p class="btn"><a href="/Event/FriendRcmmdRenewal"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2024/Social_240307/images/ev_btn.png" alt="친구추천 event 바로가기"></a></p>
+                </div>
+            </div>
+            <!-- con08: 전문학습설계 -->
+            <div class="con08">
+                <div class="inner_1200">
+                    <p class="pt110"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/con08_img.png" alt="학위 및 자격증 취득 전문 학습설계"></p>
+                </div>
+            </div>
+            <!-- bottom_bn -->
+            <div class="bottom_bn">
+                <div class="inner_1200">
+                    <p class="pt80"><img src="//cdn.kystudy.co.kr/User/Content/images/event/2026/kTeacherEV_0109/images/bottom_tx.png" alt="메가스터디그룹이 만든 김영평생교육원 "></p>
+                </div>
+            </div>
+        </div>	
     </main>
 
    <footer class="site_footer">
